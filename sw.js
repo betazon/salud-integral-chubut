@@ -1,7 +1,7 @@
-const CACHE = 'salud-integral-v1';
+const CACHE = 'salud-integral-v2';
 const CORE = ['./', './index.html', './styles.css', './app.js', './manifest.json',
-  './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './media/poster.jpg'];
-const VIDEO = './media/apertura.mp4';
+  './icon-192.png', './icon-512.png', './icon-maskable-512.png', './poster.jpg'];
+const VIDEO = './apertura.mp4';
 
 self.addEventListener('install', e => {
   e.waitUntil((async () => {

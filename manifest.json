@@ -1,0 +1,16 @@
+{
+  "name": "Programa Provincial de Detección Temprana y Rehabilitación Integral para Adultos Mayores",
+  "short_name": "Salud Integral Chubut",
+  "description": "Programa provincial de salud integral para adultos mayores del Chubut.",
+  "lang": "es-AR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAFBFC",
+  "theme_color": "#1B4B72",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
