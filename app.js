@@ -39,6 +39,13 @@ SISTEMICAS.forEach((d, i) => {
 });
 showSis(0);
 
+// Defunciones por año (estadísticas vitales)
+const ANIOS = [[2021, 109, 38], [2022, 84, 59], [2023, 96, 77], [2024, 61, 18], [2025, 147, null]];
+const MAXA = 173;
+$('#anios').innerHTML = '<p class="leyenda"><i class="d"></i> Diabetes <i class="h"></i> Hipertensión</p>' + ANIOS.map(([a, d, h]) =>
+  '<div class="fila"><span class="y">' + a + '</span><span class="barra"><i class="d" style="width:' + (d / MAXA * 100) + '%"></i>' +
+  (h ? '<i class="h" style="width:' + (h / MAXA * 100) + '%"></i>' : '') + '</span><span class="n">' + d + (h ? ' + ' + h + ' = ' + (d + h) : ' diabetes (HTA no codificada*)') + '</span></div>').join('');
+
 // Navegación: sección activa
 const links = [...document.querySelectorAll('.nav a')];
 const io = new IntersectionObserver(es => es.forEach(e => {

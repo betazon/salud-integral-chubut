@@ -1,4 +1,4 @@
-const CACHE = 'salud-integral-v2';
+const CACHE = 'salud-integral-v3';
 const CORE = ['./', './index.html', './styles.css', './app.js', './manifest.json',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png', './poster.jpg'];
 const VIDEO = './apertura.mp4';
